@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "sabbir-hossain-00"
-  }
+  },
+  "targets": {
+    "sabbir-hossain-00": {
+      "hosting": {
+        "portfolio": [
+          "sabbir-hossain-00"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

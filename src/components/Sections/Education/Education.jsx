@@ -6,7 +6,7 @@ export const Education = () => {
         Education
       </h1>
 
-      <div className="max-w-md mx-auto bg-[#111] rounded-lg p-6 text-white font-sans">
+      <div className="max-w-lg mx-auto bg-[#111] rounded-lg p-6 text-white font-sans">
         <div className="flex items-start space-x-4 border border-[#3c3c5e] rounded-lg p-6">
           <div className="w-6 h-6 border-2 mt-1 border-green-500 rounded-full shrink-0"></div>
 
